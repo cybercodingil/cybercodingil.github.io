@@ -136,6 +136,8 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 
 - `boolean-basics` [code-concept] (L1) — Say: A Boolean is a value with only two options: True or False (in Python written with a capital letter). Comparisons give a Boolean: with `age = 15`, `print(age >= 18)` shows False – and that's how `if` decides what the program does. It is named after the mathematician George Boole. | Don't say: version history; that it is "the simplest type"; that bool is a subclass of int (sources differ on details). | Visual: explainer – code `age = 15` / `print(age >= 18)` → a big switch/scale with two sides True (green) / False (red), pointer on False → terminal output `False`; small note "רק שתי אפשרויות". | Source: https://en.wikipedia.org/wiki/Boolean_data_type ; https://en.wikipedia.org/wiki/Python_syntax_and_semantics
 
+- `library-import-basics` [code-concept] (L1) — Say: A library (in Python also called a module) is ready-made code that someone else already wrote, which you can use in your program instead of writing it yourself – you bring it in with `import`. Example: `import random` then `random.randint(1, 6)` gives a random number from 1 to 6, like rolling a die. | Don't say: numbers of libraries; that libraries are always safe; performance claims. | Visual: explainer – bookshelf of code "books" (random, math, time) → one book `random` pulled into an editor with `import random` / `random.randint(1, 6)` → a glowing die showing a number + terminal output. | Source: https://en.wikipedia.org/wiki/Library_(computing) ; https://en.wikipedia.org/wiki/Python_syntax_and_semantics
+
 ## Cyber tips [cyber-tip]
 
 - `password-123456` [cyber-tip] (L1) — Say: "123456" keeps appearing at the top of lists of the most common leaked passwords. | Don't say: "the most common password in the world" as a single-source fact. | Visual: open padlock + password field `123456`.
@@ -186,7 +188,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 133 | unused: 107
+Total facts: 134 | unused: 107
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -215,3 +217,4 @@ Total facts: 133 | unused: 107
 - 2026-11-26 | virus-basics
 - 2026-11-27 | boolean-basics
 - 2026-11-29 | malware-basics
+- 2026-11-30 | library-import-basics
