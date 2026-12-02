@@ -138,6 +138,8 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 
 - `library-import-basics` [code-concept] (L1) — Say: A library (in Python also called a module) is ready-made code that someone else already wrote, which you can use in your program instead of writing it yourself – you bring it in with `import`. Example: `import random` then `random.randint(1, 6)` gives a random number from 1 to 6, like rolling a die. | Don't say: numbers of libraries; that libraries are always safe; performance claims. | Visual: explainer – bookshelf of code "books" (random, math, time) → one book `random` pulled into an editor with `import random` / `random.randint(1, 6)` → a glowing die showing a number + terminal output. | Source: https://en.wikipedia.org/wiki/Library_(computing) ; https://en.wikipedia.org/wiki/Python_syntax_and_semantics
 
+- `data-types-basics` [code-concept] (L1) — Say: In Python every value has a type, and the type decides what you can do with it: `5` is a whole number (int), `3.5` is a decimal number (float), and `"5"` in quotes is text (str). Example: `5 + 5` gives 10, but `"5" + "5"` gives "55" – text is joined, not added; Python does not turn text into a number by itself. | Don't say: memory sizes; that `"5" + 5` works (it raises an error); that every language behaves the same. | Visual: explainer – editor `print(5 + 5)  # 10` / `print("5" + "5")  # 55` → two panels: number blocks 5 + 5 → 10, text tiles "5" + "5" → "55" → type badges 5 int / 3.5 float / "5" str. (Code run and checked.) | Source: https://en.wikipedia.org/wiki/Data_type ; https://en.wikipedia.org/wiki/Python_syntax_and_semantics
+
 ## Cyber tips [cyber-tip]
 
 - `password-123456` [cyber-tip] (L1) — Say: "123456" keeps appearing at the top of lists of the most common leaked passwords. | Don't say: "the most common password in the world" as a single-source fact. | Visual: open padlock + password field `123456`.
@@ -188,7 +190,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 134 | unused: 106
+Total facts: 135 | unused: 106
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -219,3 +221,4 @@ Total facts: 134 | unused: 106
 - 2026-11-29 | malware-basics
 - 2026-11-30 | library-import-basics
 - 2026-12-01 | firewall
+- 2026-12-02 | data-types-basics
