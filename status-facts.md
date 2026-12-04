@@ -91,6 +91,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 - `raspberry-pi-python` [code-build] (L1) — Say: With code you can control real things: on a Raspberry Pi or Arduino a few lines can turn on lights, read sensors or drive a robot. Python is the main language on Raspberry Pi. | Don't say: prices. | Visual: small board with wires to an LED, a servo and a sensor, code `led.on()` glowing.
 - `python-scraping` [code-build] (L2) — Say: With Python you can write a program that collects information from websites automatically – prices, weather, news – this is called web scraping. Always respect each site's rules. | Don't say: that it is always allowed. | Visual: spider-robot crawling across browser windows pulling data into a table.
 - `eve-online-python` [code-build] (L1) — Say: Both the server and the game software of EVE Online, an online space game, are developed in Stackless Python – a variant of the Python language. | Don't say: player numbers; that it is "the biggest" game; other games' claims not in the sources. | Visual: spaceships in battle above a planet, with a code editor showing real Stackless Python (`import stackless`, `stackless.tasklet(...)`) driving the ships. | Source: https://en.wikipedia.org/wiki/Eve_Online ; https://en.wikipedia.org/wiki/List_of_Python_software
+- `blender-python` [code-build] (L1) — Say: Blender is a free, open-source 3D program used to make animated films, visual effects and 3D models for games – and it supports Python scripting, so with a few lines of code you can build your own tools and automate work (e.g. create objects automatically). | Don't say: specific films or awards (only one source); user numbers; that Blender itself is written in Python. | Visual: 3D viewport with a row of glowing cubes appearing + editor with real Blender Python code `import bpy` / `for i in range(5): bpy.ops.mesh.primitive_cube_add(location=(i * 3, 0, 0))`. (bpy is Blender's standard Python API; code not executed here – Blender not installed.) | Source: https://en.wikipedia.org/wiki/Blender_(software) ; https://en.wikipedia.org/wiki/List_of_Python_software
 
 ## Cyber tools [cyber-tool]
 
@@ -190,7 +191,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 135 | unused: 105
+Total facts: 136 | unused: 105
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -223,3 +224,4 @@ Total facts: 135 | unused: 105
 - 2026-12-01 | firewall
 - 2026-12-02 | data-types-basics
 - 2026-12-03 | encryption-basics
+- 2026-12-04 | blender-python
