@@ -141,6 +141,8 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 
 - `data-types-basics` [code-concept] (L1) — Say: In Python every value has a type, and the type decides what you can do with it: `5` is a whole number (int), `3.5` is a decimal number (float), and `"5"` in quotes is text (str). Example: `5 + 5` gives 10, but `"5" + "5"` gives "55" – text is joined, not added; Python does not turn text into a number by itself. | Don't say: memory sizes; that `"5" + 5` works (it raises an error); that every language behaves the same. | Visual: explainer – editor `print(5 + 5)  # 10` / `print("5" + "5")  # 55` → two panels: number blocks 5 + 5 → 10, text tiles "5" + "5" → "55" → type badges 5 int / 3.5 float / "5" str. (Code run and checked.) | Source: https://en.wikipedia.org/wiki/Data_type ; https://en.wikipedia.org/wiki/Python_syntax_and_semantics
 
+- `try-except` [code-concept] (L2) — Say: When something goes wrong while a program runs, Python raises an "exception" (an error) – and without handling, the program stops with an error message. With `try / except` you tell Python: try this code, and if an error happens – run this instead of crashing. Example: `int("abc")` cannot turn text into a number and raises a ValueError; inside `try`, the `except ValueError:` block prints a friendly message instead. | Don't say: that it should hide every error; performance claims; that every language uses the word except (others use catch). | Visual: explainer – editor `try: age = int("abc")` / `except ValueError: print("not a number")` → red error explosion `ValueError` caught by a safety net labelled except → calm terminal output `not a number`; side panel without try: crash screen `Traceback… ValueError`. (Code run and checked.) | Source: https://en.wikipedia.org/wiki/Exception_handling_(programming) ; https://en.wikipedia.org/wiki/Python_syntax_and_semantics
+
 ## Cyber tips [cyber-tip]
 
 - `password-123456` [cyber-tip] (L1) — Say: "123456" keeps appearing at the top of lists of the most common leaked passwords. | Don't say: "the most common password in the world" as a single-source fact. | Visual: open padlock + password field `123456`.
@@ -191,7 +193,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 136 | unused: 104
+Total facts: 137 | unused: 104
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -226,3 +228,4 @@ Total facts: 136 | unused: 104
 - 2026-12-03 | encryption-basics
 - 2026-12-04 | blender-python
 - 2026-12-06 | wireshark
+- 2026-12-07 | try-except
