@@ -193,7 +193,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 137 | unused: 104
+Total facts: 137 | unused: 103
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -229,3 +229,4 @@ Total facts: 137 | unused: 104
 - 2026-12-04 | blender-python
 - 2026-12-06 | wireshark
 - 2026-12-07 | try-except
+- 2026-12-08 | deepfake-voice
