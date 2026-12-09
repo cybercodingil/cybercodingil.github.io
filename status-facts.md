@@ -185,6 +185,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 - `y2k` [history] (L1) — Say: The Y2K bug: many old programs stored years with two digits, so the year 2000 could be read as 1900. | Don't say: that disasters happened or that it was "fake". | Visual: digital display flipping `99` → `00`, "1900?" ghosted beside "2000".
 - `year-2038` [history] (L3) — Say: The "Year 2038 problem": systems that store time as a 32-bit number will overflow on 19 January 2038. | Don't say: that phones/most systems will crash. | Visual: 32 binary digits filling up, countdown "19.01.2038".
 - `unix-epoch` [history] (L2) — Say: Most computers count time as seconds since 1 January 1970 – "the Unix epoch". | Don't say: that all computers do. | Visual: counter `0` at 1970-01-01 → huge running number today.
+- `ctss-first-password` [history] (L1) — Say: CTSS, a computer system introduced at MIT in 1961, was the first computer system to implement password login – users had to type a password to get in. | Don't say: that Corbató "invented the password"; any story of the password file leaking; "the first password ever" (passwords are older than computers). | Visual: retro 1961 teletype/terminal printing `LOGIN` → `PASSWORD` with the typed password hidden (the Password article quotes the CTSS login: printing is turned off while the password is typed), "MIT 1961" + "CTSS" in big type, a glowing padlock. | Source: https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System ; https://en.wikipedia.org/wiki/Password
 
 ## Archive (do NOT use for new statuses – too far from cyber/coding)
 
@@ -193,7 +194,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 137 | unused: 103
+Total facts: 138 | unused: 103
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -230,3 +231,4 @@ Total facts: 137 | unused: 103
 - 2026-12-06 | wireshark
 - 2026-12-07 | try-except
 - 2026-12-08 | deepfake-voice
+- 2026-12-09 | ctss-first-password
