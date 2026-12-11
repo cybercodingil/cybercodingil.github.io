@@ -76,6 +76,8 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 
 - `scareware-basics` [cyber-concept] (L1) — Say: Scareware is malware that uses fear: a sudden fake warning like "Your computer may be infected!" pushes you to click, download or buy a "security program" – but the virus is invented, and the program is useless or itself malicious. Example: a pop-up on a website saying your computer is infected and offering an immediate "scan". | Don't say: statistics; brand/product names; that every pop-up is scareware. | Visual: explainer – browser with a flashing red fake "infected!" pop-up and a "Scan now" button → fake "antivirus" download → payment/malware; a calm side note "close the window, don't click". | Source: https://en.wikipedia.org/wiki/Scareware ; https://en.wikipedia.org/wiki/Rogue_security_software
 
+- `credential-stuffing` [cyber-concept] (L2) — Say: "Credential stuffing" is an attack where criminals take usernames/emails and passwords that leaked from one site (a data breach) and automatically try them on many other sites – they don't guess anything. It works because many people reuse the same password on several sites, so one leak opens other accounts. Protection: a different password for every site (a password manager helps) + two-factor authentication. | Don't say: success-rate or survey percentages (single-source); specific incident names/numbers; that it is brute force (it is not guessing). | Visual: explainer – leaked list from "site A" (email + password rows) → robot/script trying the same pair on many login boxes (shop, email, social, bank) → some unlock (same password) and one stays locked (different password + 2FA). | Source: https://en.wikipedia.org/wiki/Credential_stuffing ; https://en.wikipedia.org/wiki/Password (section "Password reuse")
+
 ## What you can build with code [code-build]
 
 - `python-instagram` [code-build] (L1) — Say: Instagram's servers are built with Python, using the Django web framework – the same language beginners start with. | Don't say: user numbers. | Visual: phone with a photo feed whose back panel opens to reveal Python code `from django…`.
@@ -194,7 +196,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 138 | unused: 102
+Total facts: 139 | unused: 102
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -233,3 +235,4 @@ Total facts: 138 | unused: 102
 - 2026-12-08 | deepfake-voice
 - 2026-12-09 | ctss-first-password
 - 2026-12-10 | colonial-pipeline
+- 2026-12-11 | credential-stuffing
