@@ -108,6 +108,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 - `shodan` [cyber-tool] (L2) — Say: Shodan is a search engine for internet-connected devices – instead of websites it finds servers, cameras and routers exposed online. | Don't say: device counts. | Visual: world map with glowing pins of cameras/routers, search bar `port:23`.
 - `ghidra` [cyber-tool] (L3) — Say: Ghidra is a reverse-engineering tool developed by the US NSA and released for free as open source in 2019 – it helps researchers understand how malware works from its compiled code. | Don't say: other NSA tools. | Visual: disassembly view (assembly on the left → readable C code on the right), a dragon outline.
 - `password-manager` [cyber-tool] (L1) — Say: A password manager creates a strong, different password for every site and remembers them for you – you only need to remember one master password. | Don't say: brand names. | Visual: vault with many unique key cards, one master key in front.
+- `snort` [cyber-tool] (L2) — Say: Snort is a free, open-source network intrusion detection system created in 1998 by Martin Roesch. It analyses network traffic in real time, compares it to a set of rules and raises an alert when something looks like an attack. Its logo is a pig. | Don't say: "first"/"most popular" claims, why it got its name, that it catches every attack. | Visual: pig with a big snout sniffing a stream of packets, one red packet triggers an alarm, a real rule `alert tcp any any -> any 23 (msg:"Telnet connection"; sid:1000001; rev:1;)`. | Source: https://en.wikipedia.org/wiki/Snort_(software) ; https://www.snort.org/faq/what-is-snort ; https://en.wikipedia.org/wiki/Martin_Roesch
 
 ## Code concepts [code-concept]
 
@@ -196,7 +197,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 139 | unused: 101
+Total facts: 140 | unused: 101
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -237,3 +238,4 @@ Total facts: 139 | unused: 101
 - 2026-12-10 | colonial-pipeline
 - 2026-12-11 | credential-stuffing
 - 2026-12-13 | python-games
+- 2026-12-14 | snort
