@@ -159,6 +159,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 - `updates-close-holes` [cyber-tip] (L1) — Say: Most software updates aren't just new features – they often close security holes that attackers already know about. | Don't say: percentages. | Visual: wall with a hole being patched by an "Update" brick.
 - `public-wifi-tip` [cyber-tip] (L1) — Say: On public Wi-Fi, prefer sites with HTTPS and avoid logging in to sensitive accounts – you don't know who else is on the network. | Don't say: that public Wi-Fi is always hacked. | Visual: café Wi-Fi symbol with an eye hiding in the signal waves.
 - `qr-phishing` [cyber-tip] (L1) — Say: Scammers sometimes stick fake QR codes on parking meters and posters – before scanning, check where the link really goes. | Don't say: numbers/locations of specific incidents. | Visual: QR sticker peeling off revealing another QR underneath, warning triangle.
+- `router-default-password` [cyber-tip] (L1) — Say: The home Wi-Fi router comes with a default admin username and password that may be published online or printed on the device itself – change them to your own strong password, and keep the router's software (firmware) updated. | Don't say: that a specific brand's password is known; numbers of hacked routers; "the router is the most attacked device". | Visual: router with a sticker "admin / admin" crossed out → new strong password with padlock, update arrow "firmware ✓", house Wi-Fi waves. | Source: https://www.cisa.gov/news-events/news/home-network-security (CISA, official guidance; archived 2021 page)
 
 ## Cyber & code history [history]
 
@@ -197,7 +198,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 140 | unused: 100
+Total facts: 141 | unused: 100
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -240,3 +241,4 @@ Total facts: 140 | unused: 100
 - 2026-12-13 | python-games
 - 2026-12-14 | snort
 - 2026-12-15 | if-else
+- 2026-12-16 | router-default-password
