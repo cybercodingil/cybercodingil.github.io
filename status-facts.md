@@ -198,7 +198,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 141 | unused: 100
+Total facts: 141 | unused: 99
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -242,3 +242,4 @@ Total facts: 141 | unused: 100
 - 2026-12-14 | snort
 - 2026-12-15 | if-else
 - 2026-12-16 | router-default-password
+- 2026-12-17 | first-bug-bounty
