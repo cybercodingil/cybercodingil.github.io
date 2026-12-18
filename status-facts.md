@@ -40,6 +40,8 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 - `morris-worm` [attack] (L2) — Say: The Morris worm (1988), one of the first internet worms, spread so fast that it slowed down a large part of the internet of that time; its author was the first person convicted under the US computer-fraud law. | Don't say: exact numbers of computers. | Visual: network map lighting up node by node.
 - `melissa-virus` [attack] (L1) — Say: The Melissa virus (March 1999) came in an infected Microsoft Word document by email. When someone opened it, it used Outlook to send itself to the first 50 people in their address book – so the emails looked like they came from someone you know. The flood of emails overloaded mail servers. | Don't say: damage figures; the author's name or sentence; where it was first posted. | Visual: explainer – email "Important Message From…" with attachment `list.doc` → laptop opening Word → 50 envelopes fanning out to contact icons, overloaded mail server. | Source: https://en.wikipedia.org/wiki/Melissa_(computer_virus) ; https://en.wikipedia.org/wiki/Timeline_of_computer_viruses_and_worms
 
+- `code-red-worm` [attack] (L2) — Say: The Code Red worm (July 2001) spread between web servers running Microsoft's IIS through a security hole (a buffer overflow) – for which Microsoft had already published a fix about a month earlier (bulletin MS01-033, 18 June 2001). Servers that had installed the update were not exposed to it. | Don't say: infection counts (single source); the defacement text "Hacked By Chinese!" or the Mountain Dew name story (single source); who wrote it; damage figures. | Visual: explainer timeline – calendar 18.06.2001 "update published" (green patch) → 13.07.2001 worm "Code Red" crawling along a server rack, scanning with `GET /default.ida?NNNN…` → updated server with green shield (blocked) vs unpatched server turning red. | Source: https://en.wikipedia.org/wiki/Code_Red_(computer_worm) ; https://en.wikipedia.org/wiki/Timeline_of_computer_viruses_and_worms ; https://learn.microsoft.com/en-us/security-updates/securitybulletins/2001/ms01-033
+
 ## Cyber concepts explained [cyber-concept]
 
 - `ransomware` [cyber-concept] (L1) — Say: Ransomware is malware that encrypts your files and demands payment for the key. The best protection: regular backups kept offline, and keeping systems updated. | Don't say: that paying always returns the files. | Visual: explainer – files → lock icons → ransom note with a countdown; a backup drive shield on the side.
@@ -198,7 +200,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 141 | unused: 99
+Total facts: 142 | unused: 99
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -243,3 +245,4 @@ Total facts: 141 | unused: 99
 - 2026-12-15 | if-else
 - 2026-12-16 | router-default-password
 - 2026-12-17 | first-bug-bounty
+- 2026-12-18 | code-red-worm
