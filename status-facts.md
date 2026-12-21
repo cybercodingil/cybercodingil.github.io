@@ -96,6 +96,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 - `python-scraping` [code-build] (L2) — Say: With Python you can write a program that collects information from websites automatically – prices, weather, news – this is called web scraping. Always respect each site's rules. | Don't say: that it is always allowed. | Visual: spider-robot crawling across browser windows pulling data into a table.
 - `eve-online-python` [code-build] (L1) — Say: Both the server and the game software of EVE Online, an online space game, are developed in Stackless Python – a variant of the Python language. | Don't say: player numbers; that it is "the biggest" game; other games' claims not in the sources. | Visual: spaceships in battle above a planet, with a code editor showing real Stackless Python (`import stackless`, `stackless.tasklet(...)`) driving the ships. | Source: https://en.wikipedia.org/wiki/Eve_Online ; https://en.wikipedia.org/wiki/List_of_Python_software
 - `blender-python` [code-build] (L1) — Say: Blender is a free, open-source 3D program used to make animated films, visual effects and 3D models for games – and it supports Python scripting, so with a few lines of code you can build your own tools and automate work (e.g. create objects automatically). | Don't say: specific films or awards (only one source); user numbers; that Blender itself is written in Python. | Visual: 3D viewport with a row of glowing cubes appearing + editor with real Blender Python code `import bpy` / `for i in range(5): bpy.ops.mesh.primitive_cube_add(location=(i * 3, 0, 0))`. (bpy is Blender's standard Python API; code not executed here – Blender not installed.) | Source: https://en.wikipedia.org/wiki/Blender_(software) ; https://en.wikipedia.org/wiki/List_of_Python_software
+- `microbit-python` [code-build] (L1) — Say: The BBC micro:bit is a tiny computer made for learning to code, with a display of 25 LEDs (5x5) – and a few lines of Python (MicroPython) make a heart blink on it. | Don't say: prices; numbers of devices or students; exact size; that Python is the only way to program it (blocks and JavaScript work too). | Visual: micro:bit board with a glowing LED heart + editor with real code `from microbit import *` / `while True:` / `display.show(Image.HEART)` / `sleep(500)` / `display.clear()` / `sleep(500)`. (Run against a stub of the API, not on a real board.) | Source: https://en.wikipedia.org/wiki/Micro_Bit ; https://microbit-micropython.readthedocs.io/en/v2-docs/tutorials/images.html
 
 ## Cyber tools [cyber-tool]
 
@@ -200,7 +201,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 142 | unused: 98
+Total facts: 143 | unused: 98
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -247,3 +248,4 @@ Total facts: 142 | unused: 98
 - 2026-12-17 | first-bug-bounty
 - 2026-12-18 | code-red-worm
 - 2026-12-20 | keylogger
+- 2026-12-21 | microbit-python
