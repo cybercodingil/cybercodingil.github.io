@@ -149,6 +149,8 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 
 - `try-except` [code-concept] (L2) — Say: When something goes wrong while a program runs, Python raises an "exception" (an error) – and without handling, the program stops with an error message. With `try / except` you tell Python: try this code, and if an error happens – run this instead of crashing. Example: `int("abc")` cannot turn text into a number and raises a ValueError; inside `try`, the `except ValueError:` block prints a friendly message instead. | Don't say: that it should hide every error; performance claims; that every language uses the word except (others use catch). | Visual: explainer – editor `try: age = int("abc")` / `except ValueError: print("not a number")` → red error explosion `ValueError` caught by a safety net labelled except → calm terminal output `not a number`; side panel without try: crash screen `Traceback… ValueError`. (Code run and checked.) | Source: https://en.wikipedia.org/wiki/Exception_handling_(programming) ; https://en.wikipedia.org/wiki/Python_syntax_and_semantics
 
+- `set-basics` [code-concept] (L2) — Say: In Python a set is a collection that keeps every value only once – no duplicates. Turning a list into a set removes the repeated items: with `guests = ["Dana", "Yossi", "Dana", "Noa", "Yossi"]`, `len(guests)` gives 5 but `len(set(guests))` gives 3. | Don't say: that a set keeps the original order (it is unordered); performance claims; that it changes the original list. | Visual: explainer – five name tickets → glowing `set()` gate, the two repeated tickets stamped as duplicates → a glowing circle with the three unique guests; editor with the real code and outputs 5 / 3. (Code run and checked.) | Source: https://en.wikipedia.org/wiki/Set_(abstract_data_type) ; https://docs.python.org/3/tutorial/datastructures.html
+
 ## Cyber tips [cyber-tip]
 
 - `password-123456` [cyber-tip] (L1) — Say: "123456" keeps appearing at the top of lists of the most common leaked passwords. | Don't say: "the most common password in the world" as a single-source fact. | Visual: open padlock + password field `123456`.
@@ -201,7 +203,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 143 | unused: 97
+Total facts: 144 | unused: 97
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
@@ -250,3 +252,4 @@ Total facts: 143 | unused: 97
 - 2026-12-20 | keylogger
 - 2026-12-21 | microbit-python
 - 2026-12-22 | virustotal
+- 2026-12-23 | set-basics
