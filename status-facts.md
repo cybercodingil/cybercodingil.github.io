@@ -35,6 +35,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 - `twitter-2020` [attack] (L1) — Say: In July 2020 attackers phoned Twitter employees, tricked them (social engineering) into giving access to an internal admin tool, and used it to take over famous verified accounts and post a Bitcoin scam. | Don't say: names of the celebrities; amounts. | Visual: phone call bubble "Hi, this is IT support…" → admin panel → blue verified badges posting "Send Bitcoin, get double back".
 - `yahoo-breach` [attack] (L1) — Say: In 2017 Yahoo revealed that a 2013 breach had affected all of its user accounts – about 3 billion – one of the largest data breaches ever known. | Don't say: who was behind it. | Visual: giant counter "3,000,000,000 accounts" with an envelope icon cracking open.
 - `iloveyou` [attack] (L1) — Say: In 2000 the "ILOVEYOU" virus spread worldwide through an email with the subject "ILOVEYOU" and an attachment called LOVE-LETTER-FOR-YOU. | Don't say: damage figures. | Visual: email inbox with a heart subject line and a suspicious `.TXT.vbs` attachment.
+- `anna-kournikova` [attack] (L1) — Say: In February 2001 an email worm spread worldwide disguised as a photo of tennis player Anna Kournikova. The attachment was named AnnaKournikova.jpg.vbs – not a photo but a script; Windows could hide the .vbs ending. Opening it sent the same email to everyone in the victim's Outlook address book. | Don't say: number of infected computers, damage figures, that it deleted files (it did not), that Kournikova was involved. | Visual: email 'Here you have' with a fake photo attachment (tennis ball/racket, not a real person) → the hidden .vbs ending revealed → many envelopes flying out. | Source: https://en.wikipedia.org/wiki/Anna_Kournikova_(computer_virus) ; CERT Advisory CA-2001-03 https://ftp.acc.umu.se/mirror/archive/ftp.sunet.se/pub/security/csir/cert/cert_advisories/CA-2001-03.txt
 - `stuxnet` [attack] (L2) — Say: Stuxnet is known as the first cyber weapon to cause physical damage – it sabotaged uranium-enrichment centrifuges. | Don't say: who built it. | Visual: spinning centrifuge outlines with one wobbling, code overlay.
 - `heartbleed` [attack] (L3) — Say: Heartbleed (2014) was a bug in OpenSSL, a library that protects a huge part of the web, that let attackers read pieces of a server's memory. | Don't say: percentages of the internet. | Visual: bleeding-heart icon made of code, memory blocks leaking.
 - `morris-worm` [attack] (L2) — Say: The Morris worm (1988), one of the first internet worms, spread so fast that it slowed down a large part of the internet of that time; its author was the first person convicted under the US computer-fraud law. | Don't say: exact numbers of computers. | Visual: network map lighting up node by node.
@@ -203,7 +204,7 @@ Entries added later also end with `| Source: <url> ; <url>` (see SKILL.md step 1
 ## Used (newest last)
 
 Facts already posted as a status. Prefer facts NOT listed here.
-Total facts: 144 | unused: 95
+Total facts: 145 | unused: 96
 
 - 2026-11-19 | first-bug-moth
 - 2026-11-19 | python-monty-python
